@@ -1,0 +1,293 @@
+
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal developer portfolio">
+    <title>Roshini | Developer Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header class="header">
+        <nav class="navbar container">
+
+            <a href="#home" class="logo">R<span>.</span></a>
+
+            <button class="menu-toggle" id="menu-toggle"
+                aria-label="Open navigation" aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button id="theme-toggle" class="theme-toggle"
+                aria-label="Switch theme">☀️</button>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+        <section class="hero container" id="home">
+
+            <div class="hero-content">
+
+                <span class="tag">WELCOME TO MY PORTFOLIO</span>
+
+                <h1>
+                    Hi, I'm <span>Roshini</span>
+                </h1>
+
+                <h2>Aspiring Software Developer</h2>
+
+                <p>
+                    I am an IT student passionate about programming,
+                    web development and creating innovative
+                    digital experiences.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn primary-btn">
+                        Explore My Work →
+                    </a>
+
+                    <a href="#contact" class="btn outline-btn">
+                        Contact Me
+                    </a>
+                </div>
+
+                <div class="social-links">
+                    <a href="https://github.com/" target="_blank"
+                        rel="noopener noreferrer">GitHub</a>
+                    <a href="https://www.linkedin.com/" target="_blank"
+                        rel="noopener noreferrer">LinkedIn</a>
+                </div>
+
+            </div>
+
+            <div class="hero-image">
+                <div class="image-decoration"></div>
+                <img src="images/profile.jpeg" alt="Roshini profile photo">
+            </div>
+
+        </section>
+
+        <!-- ABOUT -->
+        <section class="section container" id="about">
+
+            <div class="section-heading">
+                <span>GET TO KNOW ME</span>
+                <h2>About <span>Me</span></h2>
+            </div>
+
+            <div class="about-grid">
+
+                <div class="about-card">
+                    <h3>Who Am I?</h3>
+                    <p>
+                        Hello! I'm Roshini, an Information Technology
+                        student interested in software development.
+                        I enjoy exploring new technologies and
+                        improving my programming knowledge.
+                    </p>
+
+                    <p>
+                        My goal is to become a skilled developer
+                        and build useful applications that solve
+                        real-world problems.
+                    </p>
+                </div>
+
+                <div class="about-details">
+                    <div class="detail-card">
+                        <span>🎓</span>
+                        <div>
+                            <h3>Education</h3>
+                            <p>BTech - Information Technology</p>
+                        </div>
+                    </div>
+
+                    <div class="detail-card">
+                        <span>💻</span>
+                        <div>
+                            <h3>Interest</h3>
+                            <p>Web & Software Development</p>
+                        </div>
+                    </div>
+
+                    <div class="detail-card">
+                        <span>📍</span>
+                        <div>
+                            <h3>Location</h3>
+                            <p>Kallakurichi, Tamil Nadu</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SKILLS -->
+        <section class="section skills-section" id="skills">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <span>WHAT I KNOW</span>
+                    <h2>My <span>Skills</span></h2>
+                </div>
+
+                <div class="skills-grid">
+
+                    <div class="skill-card">
+                        <div class="skill-icon">C</div>
+                        <h3>C Programming</h3>
+                        <p>Programming Fundamentals</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon">J</div>
+                        <h3>Java</h3>
+                        <p>Object-Oriented Programming</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon">Py</div>
+                        <h3>Python</h3>
+                        <p>Programming & Logic</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon">H</div>
+                        <h3>HTML</h3>
+                        <p>Web Page Structure</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon">C</div>
+                        <h3>CSS</h3>
+                        <p>Web Page Styling</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon">JS</div>
+                        <h3>JavaScript</h3>
+                        <p>Interactive Websites</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS -->
+        <section class="section container" id="projects">
+
+            <div class="section-heading">
+                <span>MY WORK</span>
+                <h2>Featured <span>Projects</span></h2>
+            </div>
+
+            <div class="projects-grid">
+
+                <article class="project-card">
+                    <div class="project-number">01</div>
+                    <div class="project-symbol">✓</div>
+                    <h3>TaskFlow</h3>
+                    <p>
+                        A task management application designed
+                        to organize and track daily activities.
+                    </p>
+                    <div class="tech-stack">
+                        <span>Python</span>
+                        <span>Flask</span>
+                        <span>MySQL</span>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-number">02</div>
+                    <div class="project-symbol">🛍️</div>
+                    <h3>ShopEase</h3>
+                    <p>
+                        An e-commerce application with product
+                        browsing and shopping cart features.
+                    </p>
+                    <div class="tech-stack">
+                        <span>Python</span>
+                        <span>Flask</span>
+                        <span>MySQL</span>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-number">03</div>
+                    <div class="project-symbol">✦</div>
+                    <h3>Personal Portfolio</h3>
+                    <p>
+                        A responsive personal website showcasing
+                        my skills, education and projects.
+                    </p>
+                    <div class="tech-stack">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="section contact-section" id="contact">
+
+            <div class="container contact-content">
+
+                <div class="section-heading">
+                    <span>LET'S CONNECT</span>
+                    <h2>Get In <span>Touch</span></h2>
+                </div>
+
+                <p>
+                    Have an opportunity or want to connect?
+                    Feel free to reach out!
+                </p>
+
+                <a href="mailto:yourmail@example.com"
+                    class="btn primary-btn">
+                    Send Me an Email →
+                </a>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <a href="#home" class="logo">R<span>.</span></a>
+            <p>© 2026 Roshini. All Rights Reserved.</p>
+            <a href="#home">Back to Top ↑</a>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
